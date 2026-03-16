@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cjf5576j44px7"]
+
+[ext_resource type="Texture2D" uid="uid://cpwf11h37744f" path="res://icon.svg" id="1_eux4i"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_f001k"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_etyyt"]
+radius = 20.0
+height = 46.0
+
+[node name="Adventurer_sword" type="Node2D" unique_id=1097940679]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=637772260]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1184278392]
+shape = SubResource("CircleShape2D_f001k")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=282081195]
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=2007898560]
+scale = Vector2(0.37109375, 0.375)
+texture = ExtResource("1_eux4i")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1926817548]
+shape = SubResource("CapsuleShape2D_etyyt")

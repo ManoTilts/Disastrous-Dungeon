@@ -1,0 +1,36 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Disastrous Dungeon"
+run/main_scene="uid://cqw7ot0j1idp0"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+GameState="*res://scripts/autoload/GameState.gd"
+GridManager="*res://scripts/autoload/GridManager.gd"
+BuildController="*res://scripts/autoload/BuildController.gd"
+AdventurerManager="*res://scripts/autoload/AdventurerManager.gd"
+ResourceManager="*res://scripts/autoload/ResourceManager.gd"
+
+[dotnet]
+
+project/assembly_name="Disastrous Dungeon"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"

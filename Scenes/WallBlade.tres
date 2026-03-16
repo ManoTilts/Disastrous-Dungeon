@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="PlaceableItem" format=3 uid="uid://fbmj1dfv18wd"]
+
+[ext_resource type="Script" uid="uid://tjmwyg6bhwcn" path="res://scripts/Placeables/PlaceableItem.gd" id="1_ulsjm"]
+
+[resource]
+script = ExtResource("1_ulsjm")
+cost = 40
+valid_surfaces = Array[int]([1, 2])
+metadata/_custom_type_script = "uid://tjmwyg6bhwcn"

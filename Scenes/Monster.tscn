@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cgphbfeqn26wf"]
+
+[ext_resource type="Texture2D" uid="uid://cpwf11h37744f" path="res://icon.svg" id="1_yyra8"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_brqr3"]
+radius = 24.0
+height = 50.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wqfq0"]
+
+[node name="Monster" type="Node2D" unique_id=353857527]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1180718570]
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=2132790537]
+position = Vector2(-1.1920929e-07, 4.2351647e-22)
+scale = Vector2(0.42773438, 0.37890625)
+texture = ExtResource("1_yyra8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=984087790]
+shape = SubResource("CapsuleShape2D_brqr3")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=54585344]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2058495639]
+shape = SubResource("CircleShape2D_wqfq0")

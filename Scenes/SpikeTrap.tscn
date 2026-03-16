@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dn6aiq1hxy8je"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hxrxv"]
+size = Vector2(20, 19)
+
+[node name="SpikeTrap" type="Node2D" unique_id=101212038]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1443948932]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2041307889]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2130330576]
+shape = SubResource("RectangleShape2D_hxrxv")
